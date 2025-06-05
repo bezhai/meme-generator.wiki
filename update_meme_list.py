@@ -136,13 +136,13 @@ def meme_doc(meme: Meme) -> str:
     return (
         f"## {meme.key}\n\n"
         + f"- 关键词：{keywords}\n"
-        + (f"- 快捷指令：{shortcuts}\n" if shortcuts else "")
-        + (f"- 标签：{tags}\n" if tags else "")
+        # + (f"- 快捷指令：{shortcuts}\n" if shortcuts else "")
+        # + (f"- 标签：{tags}\n" if tags else "")
         + f"- 需要图片数目：{image_num}\n"
         + f"- 需要文字数目：{text_num}\n"
         + (f"- 默认文字：[{default_texts}]\n" if default_texts else "")
         + (f"- 其他参数：{args_info}\n" if args_info else "")
-        + (f"- 其他参数（命令行选项）：\n{parser_info}\n" if parser_info else "")
+        # + (f"- 其他参数（命令行选项）：\n{parser_info}\n" if parser_info else "")
         + "- 预览：（点击图片查看原图）\n\n"
         + f"{preview_image}"
     )
